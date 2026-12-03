@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-Get the Balance Forecast app running in 5 minutes!
+Get the Runway app running in 5 minutes!
 
 ## Prerequisites
 
@@ -11,7 +11,7 @@ Get the Balance Forecast app running in 5 minutes!
 ## Step 1: Install Dependencies (1 minute)
 
 ```bash
-cd /Users/edoardorinaldi/Desktop/progetti/balance-forecast
+cd /Users/edoardorinaldi/Desktop/progetti/runway
 npm install
 ```
 
