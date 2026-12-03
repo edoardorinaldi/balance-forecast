@@ -1,6 +1,6 @@
 # Vercel Deployment Guide
 
-This guide walks through deploying the Balance Forecast app to Vercel.
+This guide walks through deploying the Runway app to Vercel.
 
 ## Prerequisites
 
@@ -13,7 +13,7 @@ This guide walks through deploying the Balance Forecast app to Vercel.
 1. **Commit your work**:
 ```bash
 git add .
-git commit -m "Complete React implementation of Balance Forecast"
+git commit -m "Complete React implementation of Runway"
 git push origin main
 ```
 
