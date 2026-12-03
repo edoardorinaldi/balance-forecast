@@ -1,11 +1,11 @@
-# Balance Forecast
+# Runway
 
 A production-ready React application for forecasting account balance over time based on recurring transactions. Built with React, TypeScript, Vite, Supabase, and Recharts.
 
 ## Features
 
 - 💰 **Transaction Management**: CRUD operations for recurring and one-time transactions
-- 📊 **Balance Forecasting**: Daily balance calculations based on transaction patterns
+- 📊 **Runwaying**: Daily balance calculations based on transaction patterns
 - 📈 **Interactive Charts**: Visualize balance trends over time with Recharts
 - 💾 **Data Persistence**: All transactions stored in Supabase
 - 🎯 **Flexible Recurrence**: Support for daily, weekly, and monthly transactions
@@ -57,7 +57,7 @@ src/
 1. **Clone the repository**
 ```bash
 git clone <repository-url>
-cd balance-forecast
+cd runway
 ```
 
 2. **Install dependencies**
