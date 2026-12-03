@@ -1,6 +1,6 @@
 # Supabase Setup Guide
 
-This guide provides step-by-step instructions to set up the Supabase backend for the Balance Forecast application.
+This guide provides step-by-step instructions to set up the Supabase backend for the Runway application.
 
 ## Prerequisites
 
@@ -14,7 +14,7 @@ This guide provides step-by-step instructions to set up the Supabase backend for
 3. Sign in with GitHub or email
 4. Click "New Project"
 5. Fill in project details:
-   - **Name**: `balance-forecast` (or your preference)
+   - **Name**: `runway` (or your preference)
    - **Database Password**: Generate strong password (save it!)
    - **Region**: Choose closest to you
    - **Pricing**: Select "Free" tier
