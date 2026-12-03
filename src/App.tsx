@@ -106,7 +106,7 @@ function App() {
     <div className="min-h-screen bg-muted/30">
       <header className="border-b bg-background">
         <div className="mx-auto max-w-5xl px-4 py-6">
-          <h1 className="text-2xl font-semibold tracking-tight">💸 Balance Forecast</h1>
+          <h1 className="text-2xl font-semibold tracking-tight">💸 Runway</h1>
           <p className="text-sm text-muted-foreground">
             Forecast your account balance based on recurring transactions
           </p>
@@ -220,7 +220,7 @@ function App() {
       </main>
 
       <footer className="border-t py-6 text-center text-sm text-muted-foreground">
-        Balance Forecast — React + Google Sheets
+        Runway — React + Google Sheets
       </footer>
     </div>
   );
