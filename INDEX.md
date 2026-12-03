@@ -1,6 +1,6 @@
 # 📚 Documentation Index
 
-Welcome to the Balance Forecast project! This document provides a roadmap to all available documentation.
+Welcome to the Runway project! This document provides a roadmap to all available documentation.
 
 ## 🚀 Getting Started (Start Here!)
 
@@ -72,7 +72,7 @@ Welcome to the Balance Forecast project! This document provides a roadmap to all
 ## 📁 File Structure
 
 ```
-balance-forecast/
+runway/
 ├── 📄 Documentation
 │   ├── README.md                      # Project overview
 │   ├── QUICK_START.md                 # 5-minute setup
